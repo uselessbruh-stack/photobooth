@@ -2,6 +2,8 @@
 
 A hand-drawn lavender photobooth experience built with Next.js. Guests choose a film look and frame, take a sequence of photos, watch their strip develop, then download the finished keepsake.
 
+![Little Moments Photobooth preview](./preview.png)
+
 ## Run locally
 
 ```bash
